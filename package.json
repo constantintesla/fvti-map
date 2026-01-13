@@ -1,0 +1,15 @@
+{
+  "name": "tactical-storyline-manager",
+  "version": "1.0.0",
+  "description": "Система управления сюжетными тактическими играми на местности",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:bot": "cd telegram-bot && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../telegram-bot && npm install"
+  },
+  "keywords": ["tactical", "games", "telegram", "maps"],
+  "author": "",
+  "license": "ISC"
+}
